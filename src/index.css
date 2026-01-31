@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== GLOBAL SAFETY & BASELINE ===== */
+html,
+body {
+  background-color: #ffffff; /* surface.base */
+  color: #111827; /* text.primary */
+  overflow-x: hidden;
+}
+
+#root {
+  overflow-x: hidden;
+}

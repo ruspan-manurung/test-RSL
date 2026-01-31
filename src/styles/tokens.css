@@ -1,0 +1,11 @@
+/* src/styles/tokens.css */
+:root {
+  --color-brand-primary: #1a3b8e;
+  --color-brand-accent: #fdd835;
+
+  --color-surface-base: #ffffff;
+  --color-surface-soft: #f9fafb;
+
+  --color-text-primary: #111827;
+  --color-text-secondary: #4b5563;
+}
